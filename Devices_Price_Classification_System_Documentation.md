@@ -77,7 +77,8 @@ This documentation provides a step-by-step guide on the data processing procedur
 * A better understanding of the data and the relationships between features.
 * Information about outliers and price range.
 * Data visualizations for better comprehension.
-##Implementation of Machine Learning Algorithms for Price Prediction
+
+## Implementation of Machine Learning Algorithms for Price Prediction
 
 documentation presents the implementation of various machine learning algorithms for the task of price prediction. The algorithms explored include:
 
@@ -92,6 +93,55 @@ documentation presents the implementation of various machine learning algorithms
 * XGBoost
 
 The performance of each algorithm was evaluated using the confusion matrix and accuracy metrics. Ultimately, **SVM** emerged as the best-performing algorithm for the given dataset.
+
+## Simplified Explanation of SVM Analysis for Price Prediction
+
+**1. Introduction:**
+
+* Support Vector Machine (SVM) is a powerful machine learning algorithm that can be used for price prediction.
+* This documentation aims to explain how SVM can be used for price prediction in simple terms.
+
+**2. Exploratory Data Analysis (EDA):**
+
+* EDA is a technique to understand the data better.
+* The top 8 features for price prediction were identified using EDA.
+* EDA results show the distribution of data for each feature.
+
+**3. Distribution of Predicted Classes:**
+
+* A bar chart shows the number of predicted points for each class.
+* A pie chart shows the percentage of predicted points for each class.
+
+**4. Classification Report:**
+
+* The classification report shows the accuracy of SVM in classifying points.
+* Performance metrics include recall, precision, and F1-score.
+
+**5. Linear Discriminant Analysis (LDA):**
+
+* LDA is a technique to improve SVM performance.
+* LDA results show how the data is better separated between classes.
+
+**6. Visualizing Training Set Results:**
+
+* Scatter plots show the distribution of points in the feature space.
+* Density plots show the concentration of points in the feature space.
+
+**7. Visualizing Test Set Results:**
+
+* The same methods used for the training set are used to visualize the test set results.
+
+**8. Saving the Model:**
+
+* The trained SVM model is saved on disk for later use.
+
+**9. Conclusion:**
+
+* The key findings of SVM are summarized.
+* The strengths and weaknesses of SVM are discussed.
+* Improvements for SVM are suggested.
+
+
 
 ## API Documentation - Flask
 
