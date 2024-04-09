@@ -78,7 +78,22 @@ This documentation provides a step-by-step guide on the data processing procedur
 * Information about outliers and price range.
 * Data visualizations for better comprehension.
 
+Title: Implementation of Machine Learning Algorithms for Price Prediction
 
+Introduction:
+
+This documentation presents the implementation of various machine learning algorithms for the task of price prediction. The algorithms explored include:
+
+Logistic Regression
+Decision Tree (Gini Impurity)
+Decision Tree (Entropy)
+Random Forest
+K-Nearest Neighbors (KNN)
+Naive Bayes
+Support Vector Machine (SVM)
+Gradient Boosting Classifier (GBC)
+XGBoost
+The performance of each algorithm was evaluated using the confusion matrix and accuracy metrics. Ultimately, SVM emerged as the best-performing algorithm for the given dataset.
 
 ## API Documentation - Flask
 
