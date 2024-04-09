@@ -185,77 +185,36 @@ This documentation provides information about the API developed using Flask. Thi
 The API can be tested using tools like Postman .
 
 
+## Spring Boot Project for Device Price Prediction
 
+This project utilizes Spring Boot to create a RESTful API for predicting device prices. Here's a breakdown of the key components:
 
-## Spring Boot Project Documentation
+**1. Entities:**
 
-This document describes a Spring Boot project designed to interact with a Python service for price prediction.
+* **Device:** This entity models a device in your system. It likely contains attributes that describe the device's specifications, such as brand, model, memory, etc.
 
-### 1. Entities
+**2. Repositories:**
 
-* **Device:**
-    * This entity represents a test case used for price prediction.
-    * **Attributes:**
-        * **id (Long):** Unique identifier for the test case (primary key). (Auto-generated)
-        * **deviceId (Long):** The ID of the device for which the price is predicted.
-        * **predictedPrice (Double):** The predicted price received from the Python service.
-        * **timestamp (LocalDateTime):** The timestamp of the prediction. (Automatically populated)
+* **DeviceRepository:** This interface interacts with the database to manage Device entities. It provides methods for CRUD (Create, Read, Update, Delete) operations on devices.
 
-### 2. Endpoints
+**3. Services:**
 
-**2.1 POST Endpoints:**
+* **DeviceService:** This service layer handles business logic related to devices. It interacts with the DeviceRepository to perform operations like fetching specific devices or adding new ones.
 
-* **POST /api/test-cases:**
+**4. Controllers:**
 
-    * This endpoint creates a new test case and calls the Python service for price prediction.
-    * **Request Body:**
-        * A JSON object representing the new test case with the following attribute:
-            * **deviceId (Long):** Required. The ID of the device for which the price prediction is needed.
-    * **Response:**
-        * A JSON object representing the newly created test case with its generated ID, predicted price, and timestamp.
-        * Example response:
+* **DeviceController:** This controller class handles incoming HTTP requests related to devices. It maps these requests to appropriate methods within the service layer.
 
-        ```json
-        {
-          "id": 1,
-          "deviceId": 123,
-          "predictedPrice": 1099.99,
-          "timestamp": "2024-04-09T14:28:00"
-        }
-        ```
+**5. Endpoints:**
 
-**2.2 Error Handling:**
+The API offers several functionalities:
 
-* The endpoint should handle potential errors during interaction with the Python service. 
-* In case of errors, the endpoint should return appropriate HTTP status codes (e.g., 500 Internal Server Error) with a descriptive error message.
+* **GET /api/devices:** Retrieves a list of all devices stored in the system.
+* **GET /api/devices/{id}:** Retrieves details of a specific device by its unique identifier.
+* **POST /api/devices:** Creates a new device entry in the system by accepting device specifications in the request body.
+* **POST /api/predict/{deviceId}:** This endpoint is the core of the price prediction functionality. It takes the ID of a device as input:
+    * **Calls an external Python API:** Likely a pre-trained machine learning model, this Python API receives the device specifications and predicts the price.
+    * **Saves the predicted price:** The retrieved price is then stored within the corresponding Device entity in the database. This demonstrates good practice by integrating the prediction into your system's data.
+    * **Transaction Management:** This endpoint should ideally implement transaction management to ensure data consistency. If the price prediction fails, the entire operation (adding the price to the device entity) should be rolled back to maintain data integrity.
 
-### 3. Dependencies
-
-This project utilizes libraries like Spring MVC for REST API development and potentially a library for interacting with the Python service (depending on the chosen communication method). The specific libraries and versions will be listed in the project's pom.xml or build.gradle file.
-
-### 4. Running the Application
-
-1.  **Prerequisites:**
-    * Ensure you have Java and Maven (or Gradle) installed on your system.
-2.  **Clone the project:**
-    * Clone the project repository from Github using `git clone https://<github_username>/<repository_name>.git`
-3.  **Build and run the application:**
-    * Navigate to the project directory.
-    * Run `mvn clean install` (for Maven) or `./gradlew build` (for Gradle) to build the project.
-    * Run the application using `mvn spring-boot:run` (for Maven) or `./gradlew bootRun` (for Gradle).
-
-### 5. Testing the Endpoints
-
-You can test the functionality of the endpoints using tools like Postman or curl. 
-
-*  **Example using curl:**
-
-```bash
-curl -X POST http://localhost:8080/api/test-cases -H "Content-Type: application/json" -d '{"deviceId": 123}'
-```
-
-This command sends a POST request to the `/api/test-cases` endpoint with the device ID 123 in the request body. The response will contain the details of the newly created test case, including the predicted price.
-
-**Note:** Replace `localhost:8080` with the actual URL of your Spring Boot application if running on a different port.
-
-This documentation provides a basic overview of the Spring Boot project.  For further details and configuration specifics, refer to the project's source code and any additional documentation files included within the repository.
+**Overall, this Spring Boot project demonstrates the creation of a RESTful API for managing devices and leveraging an external Python API for price prediction.**
