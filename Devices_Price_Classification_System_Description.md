@@ -135,15 +135,7 @@ The performance of each algorithm was evaluated using the confusion matrix and a
 
 * The trained SVM model is saved on disk for later use.
 
-**9. Conclusion:**
-
-* The key findings of SVM are summarized.
-* The strengths and weaknesses of SVM are discussed.
-* Improvements for SVM are suggested.
-
-
-
-## API Documentation - Flask
+## API-Flask
 
 **1. Introduction:**
 
@@ -218,3 +210,6 @@ The API offers several functionalities:
     * **Transaction Management:** This endpoint should ideally implement transaction management to ensure data consistency. If the price prediction fails, the entire operation (adding the price to the device entity) should be rolled back to maintain data integrity.
 
 **Overall, this Spring Boot project demonstrates the creation of a RESTful API for managing devices and leveraging an external Python API for price prediction.**
+
+**6. DataBase:**
+**PostgreSQL Databases were used to store and retrieve the devices.
