@@ -1,4 +1,4 @@
-### ## Project Description
+###Project Description
 This project consists of three main parts:
 
 1. Python Project:
@@ -23,6 +23,176 @@ The following diagram illustrates the interaction between these components:
 API (Flask)
 ### Spring Boot Project (REST API) 
   Clients (Web Applications, Mobile Apps)
+## Documentation of Data Processing Steps for Devices Price Classification System
+
+**Introduction:**
+
+This documentation provides a step-by-step guide on the data processing procedures followed in the Devices Price Classification System. These steps aim to clean and prepare the data for machine learning modeling.
+
+**Steps:**
+
+**1. Handling Missing Values:**
+
+* Techniques like **imputation** and **deletion** were employed to address missing data points.
+
+**2. Displaying Information about the Dataset:**
+
+* Essential information about the dataset was displayed, including:
+    * Number of observations.
+    * Number of features.
+    * Types of features (numerical or categorical).
+
+**3. Summary Statistics of the Training Dataset:**
+
+* Descriptive statistics were calculated for the training dataset, such as:
+    * Mean.
+    * Median.
+    * Standard deviation.
+    * Minimum.
+    * Maximum.
+
+**4. Correlation of Attributes:**
+
+* The correlation of attributes was analyzed to understand the relationships between features.
+
+**5. Outlier Analysis of Non-Categorical Data:**
+
+* Outliers in non-categorical data were identified and treated.
+
+**6. Correlation between Attributes and Price Range:**
+
+* The correlation between attributes and price range was analyzed to understand the impact of each feature on the price range.
+
+**7. Data Visualization:**
+
+* Data visualization techniques like **histograms** and **scatterplots** were used to gain a better understanding of the data.
+
+**8. Drawing a Flowchart:**
+
+* A flowchart was created to illustrate the data processing steps.
+
+**Data Processing Outputs:**
+
+* A clean and ready-to-use dataset for modeling.
+* A better understanding of the data and the relationships between features.
+* Information about outliers and price range.
+* Data visualizations for better comprehension.
+
+
+
+
+## Documentation of Data Processing Steps for Devices Price Classification System
+
+**Introduction:**
+
+This documentation provides a step-by-step guide on the data processing procedures followed in the Devices Price Classification System. These steps aim to clean and prepare the data for machine learning modeling.
+
+**Steps:**
+
+**1. Handling Missing Values:**
+
+* Techniques like **imputation** and **deletion** were employed to address missing data points.
+
+**2. Displaying Information about the Dataset:**
+
+* Essential information about the dataset was displayed, including:
+    * Number of observations.
+    * Number of features.
+    * Types of features (numerical or categorical).
+
+**3. Summary Statistics of the Training Dataset:**
+
+* Descriptive statistics were calculated for the training dataset, such as:
+    * Mean.
+    * Median.
+    * Standard deviation.
+    * Minimum.
+    * Maximum.
+
+**4. Correlation of Attributes:**
+
+* The correlation of attributes was analyzed to understand the relationships between features.
+
+**5. Outlier Analysis of Non-Categorical Data:**
+
+* Outliers in non-categorical data were identified and treated.
+
+**6. Correlation between Attributes and Price Range:**
+
+* The correlation between attributes and price range was analyzed to understand the impact of each feature on the price range.
+
+**7. Data Visualization:**
+
+* Data visualization techniques like **histograms** and **scatterplots** were used to gain a better understanding of the data.
+
+**8. Drawing a Flowchart:**
+
+* A flowchart was created to illustrate the data processing steps.
+
+**Data Processing Outputs:**
+
+* A clean and ready-to-use dataset for modeling.
+* A better understanding of the data and the relationships between features.
+* Information about outliers and price range.
+* Data visualizations for better comprehension.
+
+
+
+
+## Documentation of Data Processing Steps for Devices Price Classification System
+
+**Introduction:**
+
+This documentation provides a step-by-step guide on the data processing procedures followed in the Devices Price Classification System. These steps aim to clean and prepare the data for machine learning modeling.
+
+**Steps:**
+
+**1. Handling Missing Values:**
+
+* Techniques like **imputation** and **deletion** were employed to address missing data points.
+
+**2. Displaying Information about the Dataset:**
+
+* Essential information about the dataset was displayed, including:
+    * Number of observations.
+    * Number of features.
+    * Types of features (numerical or categorical).
+
+**3. Summary Statistics of the Training Dataset:**
+
+* Descriptive statistics were calculated for the training dataset, such as:
+    * Mean.
+    * Median.
+    * Standard deviation.
+    * Minimum.
+    * Maximum.
+
+**4. Correlation of Attributes:**
+
+* The correlation of attributes was analyzed to understand the relationships between features.
+
+**5. Outlier Analysis of Non-Categorical Data:**
+
+* Outliers in non-categorical data were identified and treated.
+
+**6. Correlation between Attributes and Price Range:**
+
+* The correlation between attributes and price range was analyzed to understand the impact of each feature on the price range.
+
+**7. Data Visualization:**
+
+* Data visualization techniques like **histograms** and **scatterplots** were used to gain a better understanding of the data.
+
+**8. Drawing a Flowchart:**
+
+* A flowchart was created to illustrate the data processing steps.
+
+**Data Processing Outputs:**
+
+* A clean and ready-to-use dataset for modeling.
+* A better understanding of the data and the relationships between features.
+* Information about outliers and price range.
+* Data visualizations for better comprehension.
 
 ## API Documentation - Flask
 
