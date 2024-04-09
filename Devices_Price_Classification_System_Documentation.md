@@ -77,9 +77,7 @@ This documentation provides a step-by-step guide on the data processing procedur
 * A better understanding of the data and the relationships between features.
 * Information about outliers and price range.
 * Data visualizations for better comprehension.
-## Documentation for Github Wiki
-
-**Title:** Implementation of Machine Learning Algorithms for Price Prediction
+##Implementation of Machine Learning Algorithms for Price Prediction
 
 documentation presents the implementation of various machine learning algorithms for the task of price prediction. The algorithms explored include:
 
