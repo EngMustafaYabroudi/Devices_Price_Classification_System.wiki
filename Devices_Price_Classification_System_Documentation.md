@@ -5,27 +5,24 @@ This project consists of three main parts:
 
 This section contains the Python code that utilizes machine learning for price prediction.
 It might also include code for data processing and preparation.
+
 2. Spring Boot Project:
 
 This section includes a Spring Boot application that provides a REST API to access the price prediction functionalities.
 Interestingly, the endpoints are built using the Flask framework within the Spring Boot application.
+
 3. Machine Learning Project:
 
 This section encompasses the models trained using machine learning techniques for price prediction.
 Common machine learning models used for this purpose include linear regression, random forests, and neural networks.
 The following diagram illustrates the interaction between these components:
 
-Python Project (Machine Learning)
-    |
-    |--- Data Processing & Preparation
-    |
-    |--- Prediction Model
-    |
-    |--- API (Flask)
-    |
-Spring Boot Project (REST API)
-    |
-    |--- Clients (Web Applications, Mobile Apps)
+### Python Project (Machine Learning) 
+ Data Processing & Preparation
+ Prediction Model 
+API (Flask)
+### Spring Boot Project (REST API) 
+  Clients (Web Applications, Mobile Apps)
 
 ## API Documentation - Flask
 
