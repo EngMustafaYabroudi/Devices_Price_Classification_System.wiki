@@ -23,7 +23,7 @@ The following diagram illustrates the interaction between these components:
 API (Flask)
 ### Spring Boot Project (REST API) 
   Clients (Web Applications, Mobile Apps)
-## Documentation of Data Processing Steps for Devices Price Classification System
+## Data Processing Steps for Devices Price Classification System
 
 **Introduction:**
 
