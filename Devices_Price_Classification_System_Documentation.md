@@ -1,10 +1,83 @@
+Project Description
+This project consists of three main parts:
+
+1. Python Project:
+
+This section contains the Python code that utilizes machine learning for price prediction.
+It might also include code for data processing and preparation.
+2. Spring Boot Project:
+
+This section includes a Spring Boot application that provides a REST API to access the price prediction functionalities.
+Interestingly, the endpoints are built using the Flask framework within the Spring Boot application.
+3. Machine Learning Project:
+
+This section encompasses the models trained using machine learning techniques for price prediction.
+Common machine learning models used for this purpose include linear regression, random forests, and neural networks.
+The following diagram illustrates the interaction between these components:
+
+Python Project (Machine Learning)
+    |
+    |--- Data Processing & Preparation
+    |
+    |--- Prediction Model
+    |
+    |--- API (Flask)
+    |
+Spring Boot Project (REST API)
+    |
+    |--- Clients (Web Applications, Mobile Apps)
+
+## API Documentation - Flask
+
+**1. Introduction:**
+
+This documentation provides information about the API developed using Flask. This document aims to help developers understand how to use the API and integrate it into their applications.
+
+**2. Endpoints:**
+
+* **POST /predict:**
+    * **Description:** Use this endpoint to predict the price based on data features.
+    * **Request:**
+        * **Request type:** POST
+        * **URL path:** /predict
+        * **Request body:** JSON containing data features.
+        * **Example request body:**
+
+        ```json
+        {
+          "feature1": 12.34,
+          "feature2": "value2",
+          "feature3": true,
+          ...
+          "featureN": 100
+        }
+        ```
+    * **Response:**
+        * **Response type:** JSON
+        * **Response content:**
+            * **predictedPrice:** The predicted price.
+            * **Example response JSON:**
+
+            ```json
+            {
+              "predictedPrice": 1099.99
+            }
+            ```
+
+**3. Testing the API:**
+
+The API can be tested using tools like Postman .
+
+
+
+
 ## Spring Boot Project Documentation
 
 This document describes a Spring Boot project designed to interact with a Python service for price prediction.
 
 ### 1. Entities
 
-* **TestCase:**
+* **Device:**
     * This entity represents a test case used for price prediction.
     * **Attributes:**
         * **id (Long):** Unique identifier for the test case (primary key). (Auto-generated)
