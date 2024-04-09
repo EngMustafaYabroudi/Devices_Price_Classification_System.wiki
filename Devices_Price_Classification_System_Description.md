@@ -212,4 +212,4 @@ The API offers several functionalities:
 **Overall, this Spring Boot project demonstrates the creation of a RESTful API for managing devices and leveraging an external Python API for price prediction.**
 
 **6. DataBase:**
-**PostgreSQL Databases were used to store and retrieve the devices.
+PostgreSQL Databases were used to store and retrieve the devices.
